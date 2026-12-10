@@ -1,1 +1,2 @@
 # Pinned so the vulnerability scan can match exact versions.
+PyYAML==5.3.1
